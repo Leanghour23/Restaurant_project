@@ -26,6 +26,8 @@
                 <th>Name</th>
                 <th>Price</th>
                 <th>Qty</th>
+                <th>Description</th>
+                <th>Total</th>
                 <th>Action</th>
             </tr>
         </thead>
@@ -37,6 +39,8 @@
                 <td>{{$f->name}}</td>
                 <td>$ {{$f->price}}</td>
                 <td>{{$f->qty}}</td>
+                <td>{{$f->description}}</td>
+                <td>${{ $f->price * $f->qty }}</td>
                 <td>
                     <button class="btn btn-warning edit-btn"
                         data-id="{{$f->id}}"
